@@ -2,7 +2,7 @@
 
 # Ufuk Bulduk
 
-**Data Engineer · Data Scientist · System Architect**
+**Data Engineer · System Data Architect**
 
 Building dependable data platforms and turning complex datasets into useful products.
 Based in Istanbul, Türkiye.
