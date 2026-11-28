@@ -3,7 +3,7 @@
 
 ### Hi there <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
-My name is Ufuk Bulduk. I live in İstanbul,Turkey. I’m currently working on DWH as a Data Engineer at Turkcell Technology.</b>
+My name is Ufuk Bulduk. I live in İstanbul,Turkey. I’m currently working on DWH as a System Architect in Data Engineer Team at ING Technology.</b>
 <!--You can find me on [![GitHub][2.1]][1] and [![LinkedIn][3.2]][2].<br> -->
 
 🔭 I’m currently working on DWH as an Engineer.<br>
